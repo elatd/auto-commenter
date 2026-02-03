@@ -37,6 +37,7 @@ This document summarizes all changes made to convert the project to an open-sour
 ### Templates
 - `.claude/skills/reddit-commenter/resources/product.md` - Generic product info template
 - `.claude/skills/reddit-commenter/resources/personalization_reddit.md` - Generic personalization template
+- `.codex/skills/reddit-commenter/` - Codex skill directory (SKILL.md + references)
 - `leads/reddit.md` - Empty leads template
 
 ### GitHub Templates
@@ -120,7 +121,7 @@ To use this project, new users must:
 
 2. **Create their own personalization file**
    - Collect 8-10 of their Reddit comments
-   - Use Claude to analyze their style
+   - Use Codex to analyze their style
    - Save as `personalization_reddit.md`
    - See SETUP.md for detailed instructions
 

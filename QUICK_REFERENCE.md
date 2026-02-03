@@ -26,15 +26,15 @@ Quick commands and tips for using Auto-Commenter.
 ## File Locations
 
 ### Your Personal Files (DO NOT COMMIT)
-- Personalization: `.claude/skills/reddit-commenter/resources/personalization_reddit.md`
-- Product Info: `.claude/skills/reddit-commenter/resources/product.md`
+- Personalization: `.codex/skills/reddit-commenter/references/personalization_reddit.md`
+- Product Info: `.codex/skills/reddit-commenter/references/product.md`
 - Activity Logs: `tracking/reddit/YYYY-MM-DD.md`
 - Leads: `leads/reddit.md`
 
 ### Configuration Files (Can commit)
-- Subreddits: `.claude/skills/reddit-commenter/resources/subreddits.md`
-- Workflow: `.claude/skills/reddit-commenter/SKILL.md`
-- Batch Rules: `.claude/skills/reddit-commenter/BATCH.md`
+- Subreddits: `.codex/skills/reddit-commenter/references/subreddits.md`
+- Workflow: `.codex/skills/reddit-commenter/SKILL.md`
+- Batch Rules: `.codex/skills/reddit-commenter/references/batch.md`
 
 ---
 
@@ -65,7 +65,7 @@ Before posting a comment, verify:
 | Problem | Quick Fix |
 |---------|-----------|
 | "Can't find file" | Check file path and name |
-| "Page won't load" | Restart Claude, check internet |
+| "Page won't load" | Restart Codex, check internet |
 | "Not logged in" | Open Reddit in browser, log in |
 | "Rate limited" | Wait 30 min, reduce quota |
 | "Doesn't sound like me" | Update personalization file |

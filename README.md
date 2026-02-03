@@ -1,7 +1,7 @@
 # Auto-Commenter
 
 <p align="center">
-  <img src="assets/og_image.png" alt="Auto-Commenter - A Claude skill that automatically posts personalized, authentic comments in your target communities" width="100%">
+  <img src="assets/og_image.png" alt="Auto-Commenter - A Codex skill that automatically posts personalized, authentic comments in your target communities" width="100%">
 </p>
 
 <p align="center">
@@ -14,7 +14,7 @@
   <a href="https://discord.gg/vRp5Zh3HGu"><img src="https://img.shields.io/badge/Join%20Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Join Discord"></a>
 </p>
 
->A marketing automation framework using Claude Skills and Playwright MCP for authentic community engagement. Features personalized comment generation, target community selection, daily tracking, batch execution, and lead identification.
+>A marketing automation framework using Codex Skills and Playwright MCP for authentic community engagement. Features personalized comment generation, target community selection, daily tracking, batch execution, and lead identification.
 
 **Currently supports Reddit** — easily extensible to Twitter, LinkedIn, Discord, and other platforms by adding personalization files.
 
@@ -22,7 +22,7 @@
 
 ## What is This?
 
-Auto-Commenter is a Claude AI skill that:
+Auto-Commenter is a Codex AI skill that:
 - **Learns your writing style** from your actual comments
 - **Analyzes posts deeply** to understand context and intent (not keyword-based)
 - **Writes authentic comments** that pass 16-point quality checklist
@@ -49,16 +49,16 @@ npm install
 **Create personalization file:**
 1. Collect 8-10 comments you've written (various topics, lengths, tones)
 2. Ask your LLM: *"Analyze these comments and create a personalization guide"*
-3. Paste the result into `.claude/skills/reddit-commenter/resources/personalization_reddit.md`
+3. Paste the result into `.codex/skills/reddit-commenter/references/personalization_reddit.md`
 
 ### 3. Customize Target Communities
 
 **Configure subreddits:**
 1. Ask your LLM to analyze your target subreddits
-2. Paste community rules, tone, and good topics into `.claude/skills/reddit-commenter/resources/subreddits.md`
+2. Paste community rules, tone, and good topics into `.codex/skills/reddit-commenter/references/subreddits.md`
 
 **Optional - Add product info:**
-- If promoting a product, add details to `.claude/skills/reddit-commenter/resources/product.md`
+- If promoting a product, add details to `.codex/skills/reddit-commenter/references/product.md`
 
 ### 4. Run
 
@@ -80,13 +80,14 @@ npm install
 
 ```
 auto-commenter/
-├── .claude/skills/reddit-commenter/
+├── .codex/skills/reddit-commenter/
 │   ├── SKILL.md                      # Single comment workflow
-│   ├── BATCH.md                      # Batch mode execution
-│   └── resources/
+│   └── references/
 │       ├── personalization_reddit.md # YOUR writing style (customize this)
 │       ├── subreddits.md             # Target community analysis
-│       └── product.md                # Your product info (optional)
+│       ├── product.md                # Your product info (optional)
+│       └── batch.md                  # Batch mode execution
+├── .claude/skills/reddit-commenter/  # Legacy Claude format (optional)
 ├── tracking/reddit/                  # Daily activity logs
 ├── leads/reddit.md                   # Discovered potential customers
 ├── SETUP.md                          # Detailed setup guide
@@ -132,9 +133,9 @@ auto-commenter/
 
 Currently supports **Reddit**. To add other platforms:
 
-1. Copy `.claude/skills/reddit-commenter/` → `.claude/skills/[platform]-commenter/`
+1. Copy `.codex/skills/reddit-commenter/` → `.codex/skills/[platform]-commenter/`
 2. Customize `personalization_[platform].md` with platform-specific style
-3. Update `SKILL.md` and `BATCH.md` for platform APIs/browser automation
+3. Update `SKILL.md` and `references/batch.md` for platform APIs/browser automation
 4. Create `tracking/[platform]/` and `leads/[platform].md`
 
 **Coming soon:** Twitter, LinkedIn, Discord templates
@@ -176,7 +177,7 @@ MIT License - see [LICENSE](LICENSE)
 
 ---
 
-**Built with [Claude AI](https://claude.ai) and [Playwright MCP](https://github.com/executeautomation/playwright-mcp)**
+**Built with OpenAI Codex and [Playwright MCP](https://github.com/executeautomation/playwright-mcp)**
 
 ---
 
