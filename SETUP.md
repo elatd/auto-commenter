@@ -19,8 +19,7 @@ This guide will help you set up the Auto-Commenter project for Reddit automation
 
 ### Required
 
-- **Claude Desktop** or **Claude CLI**
-  - Download from: https://claude.ai/download
+- **Codex (CLI or desktop)**
   - Make sure you're logged in
 
 - **Node.js** (v16 or higher)
@@ -77,7 +76,7 @@ Check that `.mcp/settings.json` exists and contains:
 
 ### Step 1: Configure Target Subreddits
 
-Edit `.claude/skills/reddit-commenter/resources/subreddits.md`:
+Edit `.codex/skills/reddit-commenter/references/subreddits.md`:
 
 1. Keep or remove the example subreddits
 2. Add your target subreddits
@@ -100,7 +99,7 @@ Edit `.claude/skills/reddit-commenter/resources/subreddits.md`:
 
 ### Step 2: Configure Product Information
 
-Edit `.claude/skills/reddit-commenter/resources/product.md`:
+Edit `.codex/skills/reddit-commenter/references/product.md`:
 
 Replace the template with your actual product information:
 
@@ -131,7 +130,7 @@ Go to Reddit and find 8-10 comments you've written that represent your style:
 
 ### Step 2: Analyze Your Style
 
-Open Claude and provide this prompt:
+Open Codex and provide this prompt:
 
 ```
 I need you to analyze my Reddit commenting style and create a personalization guide.
@@ -159,7 +158,7 @@ Then create a personalization guide following this structure:
 
 ### Step 3: Review and Refine
 
-Claude will generate a personalization guide. Review it and:
+Codex will generate a personalization guide. Review it and:
 
 1. Check if the patterns match your style
 2. Add any missing characteristics
@@ -169,7 +168,7 @@ Claude will generate a personalization guide. Review it and:
 ### Step 4: Save the File
 
 Save the personalization guide as:
-`.claude/skills/reddit-commenter/resources/personalization_reddit.md`
+`.codex/skills/reddit-commenter/references/personalization_reddit.md`
 
 **⚠️ Important:** This file contains your personal style. Don't commit it to GitHub if it has identifying information.
 
@@ -179,15 +178,15 @@ Save the personalization guide as:
 
 ### Test Single Comment
 
-1. Open Claude Desktop
+1. Open Codex
 2. Make sure you're logged into Reddit in your browser
-3. In Claude, say:
+3. In Codex, say:
 
    ```
    Write one comment on r/YourSubreddit using the reddit-commenter skill
    ```
 
-4. Claude will:
+4. Codex will:
    - Check your tracking file
    - Navigate to the subreddit
    - Find a suitable post
@@ -208,7 +207,7 @@ Save the personalization guide as:
 - Check that you're logged into Reddit
 - Verify Playwright MCP is installed: `npx @playwright/mcp@latest --version`
 - Make sure personalization file exists
-- Check Claude's error messages
+- Check Codex's error messages
 
 ---
 
@@ -218,7 +217,7 @@ Once single comments work:
 
 ### Step 1: Review Quotas
 
-Check `.claude/skills/reddit-commenter/resources/subreddits.md` daily limits:
+Check `.codex/skills/reddit-commenter/references/subreddits.md` daily limits:
 
 ```markdown
 | Subreddit | Daily Limit |
@@ -237,7 +236,7 @@ Fill today's quota using the reddit-commenter skill
 
 ### Step 3: Monitor Progress
 
-Claude will:
+Codex will:
 - Report progress after each subreddit
 - Wait 5-15 minutes between subreddits
 - Skip subreddits with no suitable posts
@@ -252,7 +251,7 @@ Claude will:
 ### "Can't find personalization file"
 
 **Solution:**
-- Make sure file exists at: `.claude/skills/reddit-commenter/resources/personalization_reddit.md`
+- Make sure file exists at: `.codex/skills/reddit-commenter/references/personalization_reddit.md`
 - Check file name spelling (including `.md` extension)
 
 ### "Page loading failed"
@@ -265,7 +264,7 @@ Claude will:
 **Solutions:**
 - Check internet connection
 - Visit Reddit manually to verify it's up
-- Restart Claude Desktop
+- Restart Codex
 - Reinstall MCP: `npm install`
 
 ### "Comment posting failed"
